@@ -102,7 +102,7 @@ Focus:
 ## 🌍 Languages
 
 - Russian — Native
-- English — B2
+- English — B2/C1
 - Estonian — B1
 
 ---
