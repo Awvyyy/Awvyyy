@@ -1,113 +1,125 @@
-# Hi, I'm Mihhail 👋
+# Hi, I'm Mihhail
 
-I'm a Software Development student based in Tallinn, Estonia, focused on **Java Backend Development**.
+Java Backend Developer based in Tallinn, Estonia.
 
-I build backend services with **Java, Spring Boot, REST APIs, PostgreSQL and Docker**.  
-My main interests are clean API design, reliable data handling, validation, testing, and backend architecture.
+I build backend APIs with Java, Spring Boot, PostgreSQL, RabbitMQ, Docker, and tests that check real behavior instead of only happy paths. My main interest is backend work where correctness matters: validation, transaction boundaries, data consistency, idempotency, and clear API contracts.
 
-Currently looking for a **Java Backend Internship** or **Junior Backend Developer** opportunity.
+Currently looking for a Java Backend Internship or Junior Java Backend Developer opportunity.
 
----
-
-## 🛠 Tech Stack
-
-### Backend
-![Java](https://img.shields.io/badge/Java-17-orange?style=for-the-badge)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-Backend-green?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST_API-Design-blue?style=for-the-badge)
-![Hibernate](https://img.shields.io/badge/Hibernate-Basics-brown?style=for-the-badge)
-![Spring Security](https://img.shields.io/badge/Spring_Security-Basics-darkgreen?style=for-the-badge)
-
-### Database & Infrastructure
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue?style=for-the-badge)
-![Flyway](https://img.shields.io/badge/Flyway-Migrations-red?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-Containers-blue?style=for-the-badge)
-![Docker Compose](https://img.shields.io/badge/Docker_Compose-Infra-blue?style=for-the-badge)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-Messaging-orange?style=for-the-badge)
-
-### Testing & Tools
-![JUnit 5](https://img.shields.io/badge/JUnit_5-Testing-green?style=for-the-badge)
-![Mockito](https://img.shields.io/badge/Mockito-Unit_Tests-lightgreen?style=for-the-badge)
-![Rest Assured](https://img.shields.io/badge/Rest_Assured-API_Tests-purple?style=for-the-badge)
-![Testcontainers](https://img.shields.io/badge/Testcontainers-Integration_Tests-blue?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-Version_Control-red?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-Code-black?style=for-the-badge)
+[LinkedIn](https://www.linkedin.com/in/mihhail-osipchik-733376358/) | [GitHub](https://github.com/Awvyyy) | [Repositories](https://github.com/Awvyyy?tab=repositories)
 
 ---
 
-## 🚀 Selected Projects
+## Main stack
 
-### 🏦 TuumBankMock
-Core banking mock API built with **Java, Spring Boot, PostgreSQL, RabbitMQ, Docker and Testcontainers**.
+![Java](https://img.shields.io/badge/Java-17+-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-1F2937?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?style=for-the-badge)
 
-Main features:
-- Account creation
-- Currency balances
-- Transaction processing
-- Transaction history
-- Transactional outbox pattern
-- Idempotency and concurrency-safe balance updates
+I usually work around:
 
----
-
-### 🛒 marketplaceAPI
-Marketplace REST API built with **Java 17, Spring Boot, MyBatis, PostgreSQL and OpenAPI**.
-
-Main features:
-- Registration and login
-- Product and order management
-- Request validation
-- Global error handling
-- Stock checks
-- BCrypt password hashing
-- Order status transitions
+- Java 17, Spring Boot, Spring Web, Spring Security
+- REST APIs, DTOs, validation, structured error handling
+- PostgreSQL, MyBatis, Spring Data JPA, schema design
+- RabbitMQ, transactional outbox, idempotent event processing
+- Docker, Docker Compose, Gradle
+- JUnit 5, Mockito, Rest Assured, Testcontainers, JaCoCo
 
 ---
 
-### 📌 JobTracker-API
-Backend API for tracking job applications.
+## Projects worth opening first
 
-Built with:
-- Spring Boot
-- PostgreSQL
-- Flyway
-- Docker Compose
-- OpenAPI
-- Spring Security foundations
+### [TuumBankMock](https://github.com/Awvyyy/TuumBankMock)
 
----
+Core banking mock API built with Java, Spring Boot, PostgreSQL, RabbitMQ, Docker, MyBatis, Testcontainers, and k6.
 
-### 🧪 petstore-api-tests-java
-API test automation project using **Java, Maven, Rest Assured, JUnit 5 and Jackson**.
+What it shows:
 
-Focus:
-- API verification
-- Negative-path testing
-- Test structure with Maven Surefire
-- Backend-adjacent quality checks
+- account creation and multi-currency balances
+- transaction processing with `IN` and `OUT` operations
+- transaction history retrieval
+- concurrency-safe balance updates
+- idempotency for transaction creation
+- transactional outbox for safe RabbitMQ publishing
+- layered tests covering service, controller, integration, concurrency, idempotency, and outbox behavior
+- JaCoCo coverage reporting with an 80%+ coverage target
 
----
+This is the project I would open first if you want to see how I think about consistency, failure modes, and backend design trade-offs.
 
-## 📚 Currently Learning
+### [Rooted_API](https://github.com/Awvyyy/Rooted_API)
 
-- Advanced Spring Boot backend development
-- Spring Security
-- Integration testing with Testcontainers
-- Clean backend architecture
-- PostgreSQL and database design
-- Docker-based development environments
+Backend API for a Rooted application domain with users, authentication, roots, branches, leaves, email verification, messaging, and asynchronous processing.
 
----
+What it shows:
 
-## 🌍 Languages
+- Spring Boot API structure split by domain modules
+- registration and login flow
+- JWT/security configuration
+- user profile update flows
+- root, branch, and leaf CRUD-style domain services
+- email verification service
+- RabbitMQ messaging
+- outbox publisher
+- idempotent message consumer handling
+- unit tests around auth, users, roots, leaves, and outbox behavior
 
-- Russian — Native
-- English — B2/C1
-- Estonian — B1
+This is the project I would highlight as active product-style backend work: less assignment-shaped, more like a real service growing into its own architecture.
 
 ---
 
-## 📫 Contact
+## More backend work
 
-- GitHub: [github.com/Awvyyy](https://github.com/Awvyyy)
-- LinkedIn: [linkedin.com/in/mihhail-osipchik-733376358](https://www.linkedin.com/in/mihhail-osipchik-733376358)
+### [marketplaceAPI](https://github.com/Awvyyy/marketplaceAPI)
+
+Marketplace REST API with authentication, product and order management, validation, PostgreSQL persistence, BCrypt password hashing, and order status transitions.
+
+### [JobTracker-API](https://github.com/Awvyyy/JobTracker-API)
+
+Job application tracking backend built with Spring Boot, PostgreSQL, Flyway, Docker Compose, OpenAPI, and Spring Security foundations.
+
+### [petstore-api-tests-java](https://github.com/Awvyyy/petstore-api-tests-java)
+
+API test automation project using Java, Maven, Rest Assured, JUnit 5, and Jackson. Focused on endpoint verification, negative-path testing, and clean test structure.
+
+---
+
+## What I care about in backend code
+
+- APIs that are predictable for clients
+- validation that fails early and clearly
+- database updates that stay correct under retries and concurrency
+- tests that prove behavior across layers
+- local development environments that can be started with Docker
+- README files that explain the reasoning, not only the commands
+
+---
+
+## Current focus
+
+- advanced Spring Boot backend development
+- Spring Security and JWT-based authentication
+- integration testing with Testcontainers
+- event-driven backend patterns with RabbitMQ
+- PostgreSQL data modeling and transaction handling
+- cleaner service boundaries in growing applications
+
+---
+
+## Languages
+
+- Russian: native
+- English: B2/C1
+- Estonian: B1
+
+---
+
+## Contact
+
+If you are looking for a junior Java backend developer who likes careful API design, testing, and database-backed services, feel free to reach out:
+
+[LinkedIn](https://www.linkedin.com/in/mihhail-osipchik-733376358/) | [GitHub](https://github.com/Awvyyy)
