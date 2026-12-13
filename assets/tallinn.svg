@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="232" viewBox="0 0 1200 232" role="img" aria-labelledby="title desc">
+  <title id="title">Mihhail · Java Software Engineer</title>
+  <desc id="desc">The skyline of Tallinn, Estonia, at dusk.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".2">
+      <stop stop-color="#0b1828"/><stop offset=".47" stop-color="#112339"/><stop offset="1" stop-color="#254864"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffac83" stop-opacity=".55"/><stop offset="1" stop-color="#f8a57e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffe4ac"/><stop offset="1" stop-color="#f4937b"/>
+    </linearGradient>
+    <pattern id="window" width="13" height="15" patternUnits="userSpaceOnUse">
+      <path d="M4 3v5" stroke="#fdd5a2" stroke-width="3" opacity=".75"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="232" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="232" fill="url(#sky)"/>
+    <ellipse cx="955" cy="158" rx="360" ry="192" fill="url(#glow)"/>
+    <circle cx="948" cy="133" r="77" fill="url(#sun)"/>
+    <path d="M635 44h3m81 20h3m111-34h3m228 17h3m67 27h3m-389 34h3m-185-36h3" stroke="#caedfa" stroke-width="2" stroke-linecap="round"/>
+    <path d="M690 105h130m-80-7h112m191-10h130m-175 5h128M898 135h160" stroke="#ffd8b2" stroke-opacity=".35" stroke-width="2"/>
+    <path d="M505 188l95-18 83-6 69-22 53 5 35-20 37 10 54 25 86-27 90 9 93-17v90H505" fill="#435570"/>
+    <g fill="#283d57">
+      <path d="M566 186h55v-23l17-10 15 10v-24h24v-10h12v10h25v25h17v-39h32v39h25v-14h26v-31h20v42h24v-23l23-18 28 18v12h45v-20h19v23h35v-45h18v52h56v-19h32v20h13v-34h73v62H566z"/>
+      <path d="M729 130l18-36 18 36m238-20 14-50 13 50"/>
+    </g>
+    <path fill="#102235" d="M466 195h101v-10h47v-13l18-9 24 9v9h18v-14h36v-14h42v-11l24-16 29 16v4h14v-18l20-29 17 29v34h9v-20l24-17 26 17v34h29v-14l26-22 28 22v7h26v-21h41v-21l27-19 29 19v27h14v-9l20-8 22 8v-28h23v100H466z"/>
+    <g fill="#102235">
+      <path d="M819 160V93h35v65zM815 96l22-72 21 72zM811 97l8-21 7 21m21 0 7-21 8 21"/>
+      <path d="M1060 171v-60h27v60m-30-59 8-20 8-46 9 46 8 20zM1063 94q-6-10 10-19 16 9 10 19z"/>
+      <path d="M699 186v-33h25v33m-31-32 19-30 18 30zM924 184v-50h16v50m-20-50 12-36 12 36z"/>
+    </g>
+    <path d="M837 24V10m236 37V32m-6 7h12M932 98V86" stroke="#102235" stroke-width="2"/>
+    <path fill="url(#window)" d="M697 159h25v13h-25zm62-10h39v24h-39zm62-47h30v19h-30zm48 46h42v22h-42zm55-7h15v14h-15zm141-21h19v22h-19zm27 16h26v27h-26z"/>
+    <path d="M492 199h126l41-9 28 2 50-16h43l73 5 68-6 63 12 38-9 49-7 52 5 50-12h27v70H492z" fill="#0b1929"/>
+    <path d="M565 202h163m-51 8h208m40-6h192m-311 15h160m56-6h140" stroke="#547b93" stroke-width="2" opacity=".46"/>
+    <path d="M887 198h114m-88 8h60m-28 9h43m-95 1h16m-142-12h28" stroke="#ffc49c" stroke-width="2" opacity=".82"/>
+    <g font-family="Inter, Segoe UI, Arial, sans-serif">
+      <text x="54" y="58" fill="#91dbc9" font-size="21" font-weight="600" letter-spacing="4">TALLINN, ESTONIA</text>
+      <text x="50" y="139" fill="#f3f8fc" font-size="80" font-weight="700" letter-spacing="-3">Mihhail</text>
+      <text x="54" y="189" fill="#d2e6f4" font-size="33" font-weight="500">Java Software Engineer</text>
+    </g>
+  </g>
+</svg>
