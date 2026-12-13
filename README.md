@@ -1,6 +1,6 @@
 ![Mihhail · Java Software Engineer · Tallinn, Estonia](assets/tallinn.svg)
 
-[LinkedIn](https://www.linkedin.com/in/mihhail-osipchik-733376358/) · [Live demo](https://seanss.eu/) · [Experience](#experience) · [AI workflow](#how-i-use-ai) · [All repositories](https://github.com/Awvyyy?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/mihhail-osipchik/) · [Live demo](https://seanss.eu/) · [Experience](#experience) · [AI workflow](#how-i-use-ai) · [All repositories](https://github.com/Awvyyy?tab=repositories)
 
 I build full-stack applications with Java, Spring Boot, PostgreSQL and React. I’m particularly interested in database migrations, concurrent requests and what happens when a service goes offline.
 
