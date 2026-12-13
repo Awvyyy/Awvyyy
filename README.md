@@ -1,6 +1,6 @@
 ![Mihhail · Java Software Engineer · Tallinn, Estonia](assets/tallinn.svg)
 
-[LinkedIn](https://www.linkedin.com/in/mihhail-osipchik/) · [Live demo](https://seanss.eu/) · [Experience](#experience) · [AI workflow](#how-i-use-ai) · [All repositories](https://github.com/Awvyyy?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/mihhail-osipchik/) · Live demos: [Seanss](https://seanss.eu/) and [Rootedz](https://rootedz.eu/) · [Experience](#experience) · [AI workflow](#how-i-use-ai) · [All repositories](https://github.com/Awvyyy?tab=repositories)
 
 I build full-stack applications with Java, Spring Boot, PostgreSQL and React. I’m particularly interested in database migrations, concurrent requests and what happens when a service goes offline.
 
@@ -18,10 +18,10 @@ Book a seat in Tallinn and get a QR ticket. The demo supports three languages an
 
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Awvyyy/Rootedz"><img src="https://raw.githubusercontent.com/Awvyyy/Rootedz/main/docs/images/hero.jpg" width="100%" alt="A Rootedz discussion on desktop next to the feed and a reply thread on phones"></a>
+<a href="https://rootedz.eu/"><img src="https://raw.githubusercontent.com/Awvyyy/Rootedz/main/docs/images/hero.jpg" width="100%" alt="A Rootedz discussion on desktop next to the feed and a reply thread on phones"></a>
 <h3><a href="https://github.com/Awvyyy/Rootedz">Rootedz</a> · Community forum</h3>
 
-A React and Spring Boot forum where members create communities and mark helpful replies.
+A React and Spring Boot forum where members create communities and mark helpful replies. Anyone can read it, and posting needs a confirmed email.
 
 **RabbitMQ offline?** A PostgreSQL outbox keeps events for retry. A [real broker test](https://github.com/Awvyyy/Rootedz/blob/main/src/test/java/com/example/demo/messaging/RabbitDeliveryTest.java) checks retries and dead-letter delivery.
 
