@@ -18,7 +18,7 @@ Book a seat in Tallinn and get a QR ticket. The demo supports three languages an
 
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Awvyyy/Rootedz"><img src="https://raw.githubusercontent.com/Awvyyy/Rootedz/main/docs/images/feed.png" width="100%" alt="Rootedz community feed with a discussion about photography in Tallinn"></a>
+<a href="https://github.com/Awvyyy/Rootedz"><img src="https://raw.githubusercontent.com/Awvyyy/Rootedz/main/docs/images/hero.jpg" width="100%" alt="A Rootedz discussion on desktop next to the feed and a reply thread on phones"></a>
 <h3><a href="https://github.com/Awvyyy/Rootedz">Rootedz</a> · Community forum</h3>
 
 A React and Spring Boot forum where members create communities and mark helpful replies.
@@ -37,7 +37,7 @@ A React and Spring Boot forum where members create communities and mark helpful 
 </td>
 <td valign="top">
 
-[Screenshots](https://github.com/Awvyyy/Rootedz#readme) · [Event delivery](https://github.com/Awvyyy/Rootedz#event-delivery)
+[Screenshots](https://github.com/Awvyyy/Rootedz#a-walk-through-it) · [Event delivery](https://github.com/Awvyyy/Rootedz#event-delivery)
 
 <a href="https://github.com/Awvyyy/Rootedz/actions/workflows/ci.yml"><img src="https://github.com/Awvyyy/Rootedz/actions/workflows/ci.yml/badge.svg?branch=main" alt="Rootedz CI"></a>
 
