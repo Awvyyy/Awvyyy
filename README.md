@@ -32,7 +32,7 @@ Helped build internal Java tools for managing a truck parts catalog, customer re
 | Project | What I tested |
 | --- | --- |
 | [TuumBankMock](https://github.com/Awvyyy/TuumBankMock) | [Concurrent retries](https://github.com/Awvyyy/TuumBankMock/blob/main/src/test/java/org/example/tuumbankmock/TransactionIdempotencyIntegrationTest.java) with the same idempotency key produce a single withdrawal. |
-| [Rootedz](https://github.com/Awvyyy/Rooted_API) | A [RabbitMQ consumer](https://github.com/Awvyyy/Rooted_API/blob/main/src/test/java/com/example/demo/messaging/idempotency/IdempotencyServiceTest.java) skips duplicate events and tracks retries after a failure. |
+| [Rootedz](https://github.com/Awvyyy/Rootedz) | A [RabbitMQ consumer](https://github.com/Awvyyy/Rootedz/blob/main/src/test/java/com/example/demo/messaging/idempotency/IdempotencyServiceTest.java) skips duplicate events and tracks retries after a failure. |
 | [Marketplace API](https://github.com/Awvyyy/marketplaceAPI) | The [order service](https://github.com/Awvyyy/marketplaceAPI/blob/main/src/test/java/com/example/demo/service/OrderServiceTest.java) rejects invalid status changes and updates the seller’s balance when an order is complete. |
 
 **Tools I use** · Java, Spring Boot, Spring Security, PostgreSQL, JPA, MyBatis, RabbitMQ, Docker, JUnit, Testcontainers and GitHub Actions.
