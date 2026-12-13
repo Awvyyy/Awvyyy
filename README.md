@@ -47,17 +47,26 @@ A React and Spring Boot forum where members create communities and mark helpful 
 
 ## Experience
 
-**Software Engineer · Eco Advice Kinnisvara**<br>
-Oct 2026 – present · Contract<br>
-Java development and API testing.
+### Software Engineer · Eco Advice Kinnisvara
 
-**Software Engineer Intern · RmIT**<br>
-Jun – Sep 2026 · Information Technology Centre of the Ministry of Finance<br>
-Built REST APIs with Spring Boot, PostgreSQL and Docker.
+Oct 2026 – present · Contract · Tallinn, Estonia
 
-**Full Stack Engineer · Truck Center International Ltd**<br>
-Dec 2025 – Feb 2026 · Contract<br>
-Helped build internal Java tools for managing a truck parts catalog, customer records and orders.
+- Built a web app that brings competitor activity and public ads from the Meta Ad Library into one dashboard.
+- Integrating AI into the team’s existing workflows and automating routine tasks.
+
+### Software Engineer Intern · RmIT
+
+Jun – Sep 2026 · IT Centre, Ministry of Finance of Estonia · Tallinn, Estonia
+
+- Owned the schema redesign for an Oracle-to-PostgreSQL migration spanning **290+ tables** while the application stayed online.
+- Ported PL/SQL routines to PL/pgSQL and adapted Hibernate and JPA mappings to remove Oracle-specific behavior.
+
+### Full-Stack Engineer · Truck Center International Ltd
+
+Dec 2025 – Feb 2026 · Contract · Tallinn, Estonia
+
+- Replaced paid Shopify apps with custom features, cutting monthly Shopify costs by **about 87%**. Independently maintained the storefront using HTML, CSS and JavaScript.
+- Built Java and SQL tools that replaced spreadsheets for parts tracking, inventory, customer records and order processing.
 
 ## How I use AI
 
