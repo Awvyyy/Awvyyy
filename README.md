@@ -37,7 +37,7 @@ A React and Spring Boot forum where members create communities and mark helpful 
 </td>
 <td valign="top">
 
-[Screenshots](https://github.com/Awvyyy/Rootedz#a-walk-through-it) · [Event delivery](https://github.com/Awvyyy/Rootedz#event-delivery)
+[Try Rootedz](https://rootedz.eu/) · [Event delivery](https://github.com/Awvyyy/Rootedz#event-delivery)
 
 <a href="https://github.com/Awvyyy/Rootedz/actions/workflows/ci.yml"><img src="https://github.com/Awvyyy/Rootedz/actions/workflows/ci.yml/badge.svg?branch=main" alt="Rootedz CI"></a>
 
