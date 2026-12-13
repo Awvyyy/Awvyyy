@@ -2,7 +2,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/mihhail-osipchik-733376358/) · [Live demo](https://seanss.eu/) · [Experience](#experience) · [AI workflow](#how-i-use-ai) · [All repositories](https://github.com/Awvyyy?tab=repositories)
 
-I build Java backends with Spring Boot and PostgreSQL. I focus on how APIs handle concurrent requests, retries and failures across services.
+I build full-stack applications with Java, Spring Boot, PostgreSQL and React. I’m particularly interested in database migrations, concurrent requests and what happens when a service goes offline.
 
 ## Featured projects
 
@@ -23,7 +23,7 @@ Book a seat in Tallinn and get a QR ticket. The demo supports three languages an
 
 A React and Spring Boot forum where members create communities and mark helpful replies.
 
-**RabbitMQ offline?** A PostgreSQL outbox keeps events for retry. The [email consumer](https://github.com/Awvyyy/Rootedz/blob/main/src/test/java/com/example/demo/messaging/idempotency/IdempotencyServiceTest.java) checks for duplicates on redelivery.
+**RabbitMQ offline?** A PostgreSQL outbox keeps events for retry. A [real broker test](https://github.com/Awvyyy/Rootedz/blob/main/src/test/java/com/example/demo/messaging/RabbitDeliveryTest.java) checks retries and dead-letter delivery.
 
 </td>
 </tr>
@@ -72,14 +72,14 @@ Dec 2025 – Feb 2026 · Contract · Tallinn, Estonia
 
 I use AI coding agents to trace unfamiliar code, plan changes and investigate failing tests. I connect agents to repositories, browsers and other tools through the **Model Context Protocol (MCP)** and use **Skills** to give them repeatable workflows for code review, testing and documentation.
 
-For a booking change, I ask the agent to follow a request from the controller to the database and identify where two buyers could race. I then review the diff and verify the outcome with a concurrency test that checks the stored rows.
+I built a [PostgreSQL MCP server](https://github.com/Awvyyy/postgres-mcp-server) with Java and Spring AI. An agent can document a table, find missing primary keys and run approved reports. I keep the SQL under the database owner’s control and [test the MCP protocol](https://github.com/Awvyyy/postgres-mcp-server/blob/main/scripts/smoke.mjs) against a disposable PostgreSQL instance.
 
 ## More backend work
 
 | Project | A test worth reading | CI |
 | --- | --- | --- |
-| [TuumBankMock](https://github.com/Awvyyy/TuumBankMock) | [Concurrent retries](https://github.com/Awvyyy/TuumBankMock/blob/main/src/test/java/org/example/tuumbankmock/TransactionIdempotencyIntegrationTest.java) with the same idempotency key produce a single withdrawal. [Design notes](https://github.com/Awvyyy/TuumBankMock/blob/main/Thoughts.md) | [![CI](https://github.com/Awvyyy/TuumBankMock/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Awvyyy/TuumBankMock/actions/workflows/ci.yml) |
-| [Marketplace API](https://github.com/Awvyyy/marketplaceAPI) | [Completing an order](https://github.com/Awvyyy/marketplaceAPI/blob/main/src/test/java/com/example/demo/service/OrderServiceTest.java) credits the seller and refunds any outstanding listing deposit. | [![CI](https://github.com/Awvyyy/marketplaceAPI/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Awvyyy/marketplaceAPI/actions/workflows/ci.yml) |
+| [TuumBankMock](https://github.com/Awvyyy/TuumBankMock) | [Concurrent retries](https://github.com/Awvyyy/TuumBankMock/blob/main/src/test/java/org/example/tuumbankmock/TransactionIdempotencyIntegrationTest.java) with the same idempotency key produce a single withdrawal. [k6 and JaCoCo results](https://github.com/Awvyyy/TuumBankMock/blob/main/docs/measurements.md) | [![CI](https://github.com/Awvyyy/TuumBankMock/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Awvyyy/TuumBankMock/actions/workflows/ci.yml) |
+| [Marketplace API](https://github.com/Awvyyy/marketplaceAPI) | [Two buyers compete for the last item](https://github.com/Awvyyy/marketplaceAPI/blob/main/src/test/java/com/example/demo/service/OrderTransactionTest.java). PostgreSQL commits just one purchase. | [![CI](https://github.com/Awvyyy/marketplaceAPI/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Awvyyy/marketplaceAPI/actions/workflows/ci.yml) |
 
 ## Tools I use
 
