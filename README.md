@@ -12,25 +12,35 @@ I build Java backends with Spring Boot and PostgreSQL. I focus on how APIs handl
 <a href="https://seanss.eu/"><img src="https://raw.githubusercontent.com/Awvyyy/seanss/main/docs/images/hero.jpg" width="100%" alt="Seanss showtimes and seat selection on desktop and mobile"></a>
 <h3><a href="https://github.com/Awvyyy/seanss">Seanss</a> · Cinema booking</h3>
 
-Browse Tallinn screenings, choose seats and get a QR ticket in Estonian, English or Russian. Checkout uses [test cards](https://github.com/Awvyyy/seanss#accounts-and-test-data).
+Book a seat in Tallinn and get a QR ticket. The demo supports three languages and uses [test cards](https://github.com/Awvyyy/seanss#accounts-and-test-data).
 
-**Four buyers, one seat.** A PostgreSQL partial unique index prevents double booking. My [concurrency test](https://github.com/Awvyyy/seanss/blob/f7a90bcc68994084b0dc5feadfd88e0a699145a6/backend/src/test/java/ee/cinema/booking/BookingTest.java#L96-L138) starts four requests together and checks that exactly one active reservation is stored.
+**Four buyers, one seat.** A partial unique index in PostgreSQL prevents double booking. My [concurrency test](https://github.com/Awvyyy/seanss/blob/f7a90bcc68994084b0dc5feadfd88e0a699145a6/backend/src/test/java/ee/cinema/booking/BookingTest.java#L96-L138) checks that only one buyer gets the seat.
 
-[Try Seanss](https://seanss.eu/) · [Architecture](https://github.com/Awvyyy/seanss/blob/main/docs/architecture.md)
-
-<a href="https://github.com/Awvyyy/seanss/actions/workflows/ci.yml"><img src="https://github.com/Awvyyy/seanss/actions/workflows/ci.yml/badge.svg?branch=main" alt="seanss CI"></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Awvyyy/Rootedz"><img src="https://raw.githubusercontent.com/Awvyyy/Rootedz/main/docs/images/feed.png" width="100%" alt="Rootedz community feed with a discussion about photography in Tallinn"></a>
 <h3><a href="https://github.com/Awvyyy/Rootedz">Rootedz</a> · Community forum</h3>
 
-Start a community, publish a post and mark helpful replies. The React frontend talks to a Spring Boot API.
+A React and Spring Boot forum where members create communities and mark helpful replies.
 
-**What if RabbitMQ goes offline?** I store events in PostgreSQL alongside the changes that triggered them. The publisher retries delivery, and the [email consumer](https://github.com/Awvyyy/Rootedz/blob/main/src/test/java/com/example/demo/messaging/idempotency/IdempotencyServiceTest.java) checks for duplicates.
+**RabbitMQ offline?** A PostgreSQL outbox keeps events for retry. The [email consumer](https://github.com/Awvyyy/Rootedz/blob/main/src/test/java/com/example/demo/messaging/idempotency/IdempotencyServiceTest.java) checks for duplicates on redelivery.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+[Try Seanss](https://seanss.eu/) · [Architecture](https://github.com/Awvyyy/seanss/blob/main/docs/architecture.md)
+
+<a href="https://github.com/Awvyyy/seanss/actions/workflows/ci.yml"><img src="https://github.com/Awvyyy/seanss/actions/workflows/ci.yml/badge.svg?branch=main" alt="seanss CI"></a>
+
+</td>
+<td valign="top">
 
 [Screenshots](https://github.com/Awvyyy/Rootedz#readme) · [Event delivery](https://github.com/Awvyyy/Rootedz#event-delivery)
 
 <a href="https://github.com/Awvyyy/Rootedz/actions/workflows/ci.yml"><img src="https://github.com/Awvyyy/Rootedz/actions/workflows/ci.yml/badge.svg?branch=main" alt="Rootedz CI"></a>
+
 </td>
 </tr>
 </table>
@@ -51,7 +61,7 @@ Helped build internal Java tools for managing a truck parts catalog, customer re
 
 ## How I use AI
 
-I use AI coding agents to trace unfamiliar code, plan changes and investigate failing tests. I connect agents to development tools through the **Model Context Protocol (MCP)** and use **Skills** to give them repeatable workflows for code review, testing and documentation.
+I use AI coding agents to trace unfamiliar code, plan changes and investigate failing tests. I connect agents to repositories, browsers and other tools through the **Model Context Protocol (MCP)** and use **Skills** to give them repeatable workflows for code review, testing and documentation.
 
 For a booking change, I ask the agent to follow a request from the controller to the database and identify where two buyers could race. I then review the diff and verify the outcome with a concurrency test that checks the stored rows.
 
