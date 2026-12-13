@@ -1,4 +1,4 @@
-![Mihhail · Java Software Engineer · Tallinn, Estonia](assets/tallinn.svg)
+![Mihhail · Java & Full-Stack Engineer · Tallinn, Estonia](assets/header.webp)
 
 [LinkedIn](https://www.linkedin.com/in/mihhail-osipchik/) · Live demos: [Seanss](https://seanss.eu/) and [Rootedz](https://rootedz.eu/) · [Experience](#experience) · [AI workflow](#how-i-use-ai) · [All repositories](https://github.com/Awvyyy?tab=repositories)
 
